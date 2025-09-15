@@ -1,0 +1,1 @@
+Replace logo.png with your own 48x48 PNG. A tiny placeholder PNG is included as logo.png.

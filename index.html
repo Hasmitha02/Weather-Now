@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather Now</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <img src="/assets/logo.png" alt="logo" class="logo">
+      <h1>Weather Now</h1>
+      <p class="tagline">Quick, simple current weather for any city.</p>
+    </header>
+
+    <section class="controls">
+      <input id="cityInput" type="text" placeholder="Enter city (e.g. Mumbai)" />
+      <button id="searchBtn">Search</button>
+      <button id="geoBtn">Use my location</button>
+    </section>
+
+    <section id="result" class="result hidden">
+      <div class="card">
+        <h2 id="loc"></h2>
+        <div class="row">
+          <div>
+            <p id="temp" class="temp"></p>
+            <p id="desc" class="desc"></p>
+          </div>
+          <div class="meta">
+            <p>Feels like: <span id="feels"></span></p>
+            <p>Humidity: <span id="humidity"></span>%</p>
+            <p>Wind: <span id="wind"></span> m/s</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="error" class="error hidden"></section>
+
+    <footer class="footer">
+      <small>Made by <strong>Your Name</strong> — data from OpenWeatherMap</small>
+    </footer>
+  </main>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
